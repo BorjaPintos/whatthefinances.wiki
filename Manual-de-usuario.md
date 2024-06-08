@@ -1,4 +1,5 @@
-* Primera ejecución
+* [Primera ejecución](https://github.com/BorjaPintos/whatthefinances/wiki/Primera-Ejecuci%C3%B3n)
+* [Siguientes Ejecuciones](https://github.com/BorjaPintos/whatthefinances/wiki/Siguientes-Ejecuciones)
 * Login 
 
 A continuación se detallan las secciones del menú izquierdo de la aplicación.
