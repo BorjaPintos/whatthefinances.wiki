@@ -5,9 +5,9 @@
 A continuación se detallan las secciones del menú izquierdo de la aplicación.
 
 * Configuración
-* Cuentas
+* [Cuentas](https://github.com/BorjaPintos/whatthefinances/wiki/Cuentas)
 * Hacienda
-* Monederos
+* [Monederos](https://github.com/BorjaPintos/whatthefinances/wiki/Monederos)
 * Operaciones
 * Posiciones
 * Resumen
