@@ -14,6 +14,6 @@ En un principio no estoy ganando dinero de ningún tipo, quizá en el futuro pue
 
 # Secciones
 
-[Manual de usuario](https://github.com/BorjaPintos/whatthefinances/wiki/Manual-de-usuario): 
+* [Manual de usuario](https://github.com/BorjaPintos/whatthefinances/wiki/Manual-de-usuario)
 
-Manual de desarrollador: #TODO
+* Manual de desarrollador: #TODO
