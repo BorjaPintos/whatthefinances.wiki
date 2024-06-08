@@ -1,1 +1,1 @@
-#Todo
+Antes de leer esto, es preferible que se sepa la [diferencia entre monederos y cuentas](https://github.com/BorjaPintos/whatthefinances/wiki/Diferencia-entre-monedero-y-cuenta) 
