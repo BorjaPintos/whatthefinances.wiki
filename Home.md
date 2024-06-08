@@ -10,3 +10,9 @@ Soy un apasionado por la seguridad, e hice todo este desarrollo pensando en ella
 
 # ¿Cómo ganas dinero?
 En un principio no estoy ganando dinero de ningún tipo, quizá en el futuro pueda ponerle a la app algún banner de publicidad de quien quiera promocionarse, pero por ahora está echo por amor al arte.
+
+
+# Secciones
+
+Manual de usuario: 
+Manual de desarrollador: #TODO
