@@ -1,6 +1,6 @@
 # ¿Qué es WhatTheFinances?
 
-Tras llevar una cierta cantidad de tiempo usando hojas de cálculo para control de gastos, noté que había ciertas operaciones que no podía realizar fácilmente, además de que cuantos más datos/páginas tenía, más lento se volvía. De ahí y por mi pasión por la programación y la ingeniería, nace WhatTheFinances. Con lo que podrás llevar un **control **de tus **cuentas personales** y una visión clara de tu ahorro y de dónde está realmente tu dinero.
+Tras llevar una cierta cantidad de tiempo usando hojas de cálculo para control de gastos, noté que había ciertas operaciones que no podía realizar fácilmente, además de que cuantos más datos/páginas tenía, más lento se volvía. De ahí y por mi pasión por la programación y la ingeniería, nace WhatTheFinances. Con lo que podrás llevar un **control** de tus **cuentas personales** y una visión clara de tu ahorro y de dónde está realmente tu dinero y para qué lo necesitas.
 
 # ¿Cuánto cuesta?
 WhatTheFinances es gratis para cualquier persona mientras lo use con fines personales. No te voy a pedir nada a cambio ni ofrecerte planes mensuales, premiums etc. 
