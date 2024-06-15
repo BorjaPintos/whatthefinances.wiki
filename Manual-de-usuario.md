@@ -4,7 +4,7 @@
 
 A continuación se detallan las secciones del menú izquierdo de la aplicación.
 
-* Configuración
+* [Configuración](https://github.com/BorjaPintos/whatthefinances/wiki/Configuraci%C3%B3n)
 * [Cuentas](https://github.com/BorjaPintos/whatthefinances/wiki/Cuentas)
 * Hacienda
 * [Monederos](https://github.com/BorjaPintos/whatthefinances/wiki/Monederos)
