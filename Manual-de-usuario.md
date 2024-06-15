@@ -8,6 +8,6 @@ A continuación se detallan las secciones del menú izquierdo de la aplicación.
 * [Cuentas](https://github.com/BorjaPintos/whatthefinances/wiki/Cuentas)
 * Hacienda
 * [Monederos](https://github.com/BorjaPintos/whatthefinances/wiki/Monederos)
-* Operaciones
+* [Operaciones](https://github.com/BorjaPintos/whatthefinances/wiki/Operaciones)
 * Posiciones
 * Resumen
