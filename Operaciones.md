@@ -32,6 +32,7 @@ Para Cargar una Operación Favorita basta con pulsar el botón de **Cargar Opera
 
 Podremos editar todos los campos, que queramos igualmente. Esta opción simplemente ayuda a que se autocompleten con lo que tengamos configurado
 
+Puedes añadir/editar/eliminar operaciones favoritas desde el menú de [configuración](https://github.com/BorjaPintos/whatthefinances/wiki/Configuraci%C3%B3n)
 
 
 
