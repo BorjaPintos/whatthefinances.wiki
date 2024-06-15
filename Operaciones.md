@@ -26,6 +26,11 @@ Es cierto que podrías hacer una transferencias con una categoría gasto y una d
 ![formacionahorro](https://github.com/BorjaPintos/whatthefinances/assets/7646824/d0eb2ea1-6c0a-40c3-9fdf-e0e6841c3ad7)
 
 
+Para Cargar una Operación Favorita basta con pulsar el botón de **Cargar Operación Favorita** y seleccionar una de las que tenemos guardadas:
+
+![seloperacionfavorita](https://github.com/BorjaPintos/whatthefinances/assets/7646824/eb2b7aec-e893-4d82-a976-3fed061a6d2a)
+
+Podremos editar todos los campos, que queramos igualmente. Esta opción simplemente ayuda a que se autocompleten con lo que tengamos configurado
 
 
 
