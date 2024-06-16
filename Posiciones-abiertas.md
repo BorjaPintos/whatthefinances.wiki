@@ -4,4 +4,4 @@ Lo primero que habría que hacer sería pulsar en el botón de añadir y rellena
 
 ![compraparticipaciones](https://github.com/BorjaPintos/whatthefinances/assets/7646824/d61f2698-2c01-49e9-8e36-c7b6c8a4383e)
 
-Tanto la sección de [bolsa](https://github.com/BorjaPintos/whatthefinances/wiki/Bolsas), [broker](https://github.com/BorjaPintos/whatthefinances/wiki/Brokers) y [productos](https://github.com/BorjaPintos/whatthefinances/wiki/Productos) se pueden configurar desde el apartado [configuración](https://github.com/BorjaPintos/whatthefinances/wiki/Configuracion)
+Tanto la sección de [bolsa](https://github.com/BorjaPintos/whatthefinances/wiki/Bolsas), [broker](https://github.com/BorjaPintos/whatthefinances/wiki/Brokers) y [productos](https://github.com/BorjaPintos/whatthefinances/wiki/Productos) se pueden configurar desde el apartado [configuración](https://github.com/BorjaPintos/whatthefinances/wiki/Configuraci%C3%B3n)
