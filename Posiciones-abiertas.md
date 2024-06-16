@@ -18,6 +18,9 @@ Ejemplo para fondos de inversión, dejando el campo bolsa en Ninguna.
 
 Ejemplo para Onza de Oro, dejando el campo bolsa en Ninguna y bróker en ninguno, porque la onza la tienes físicamente tú:
 
-![Uploading ondadeoro.png…]()
+![onzadeoro](https://github.com/BorjaPintos/whatthefinances/assets/7646824/c4451be1-0ae4-4123-9af2-4a2f4f2b9f50)
+
+
+Esta es la vista general de las posiciones abiertas:
 
 
