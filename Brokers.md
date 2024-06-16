@@ -3,4 +3,4 @@ Es importante seleccionar si son extrangeros o no, ya que ayuda a realizar el pr
 
 ![brokers](https://github.com/BorjaPintos/whatthefinances/assets/7646824/f9302949-0346-4de9-a259-15f3242dc63f)
 
-Estos brokers estarán disponibles para seleccionar en la sección de posiciones
+Estos brokers estarán disponibles para seleccionar en la sección de [posiciones](https://github.com/BorjaPintos/whatthefinances/wiki/Posiciones)
