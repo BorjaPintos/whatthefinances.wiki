@@ -9,6 +9,7 @@
   * [Operaciones](https://github.com/BorjaPintos/whatthefinances/wiki/Operaciones)
   * [Hacienda](https://github.com/BorjaPintos/whatthefinances/wiki/Hacienda)
   * [Posiciones](https://github.com/BorjaPintos/whatthefinances/wiki/Posiciones)
+    * [Posiciones abiertas](https://github.com/BorjaPintos/whatthefinances/wiki/Posiciones-abiertas)
   * [Resumen](https://github.com/BorjaPintos/whatthefinances/wiki/Resumen)
   * [Configuración](https://github.com/BorjaPintos/whatthefinances/wiki/Configuraci%C3%B3n)
     * [Categorías Ingreso](https://github.com/BorjaPintos/whatthefinances/wiki/Categor%C3%ADas-Ingreso)
