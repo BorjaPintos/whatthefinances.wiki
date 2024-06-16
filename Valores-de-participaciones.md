@@ -4,7 +4,9 @@ La vista general cuando ya se tienen muchos valores sería algo así:
 
 ![valores partipiaciones](https://github.com/BorjaPintos/whatthefinances/assets/7646824/89484180-27a2-465a-85fc-cbd8330f12ff)
 
-Por el momento, esta sección no está automatizada con ninguna API de tercero, y ahora mismo es responsabilidad del usuario introducir este seguimiento a mano, se está planeando que pueda ser un enfoque híbrido, donde se podrían pedir actualizaciones diarias y que por otro lado pueda el usuario introducir los valores que correspondan (si por ejemplo es un producto raro que no tenga un isin, por ejemplo algo de coleccionismo, o que no esté registrado en el API del tercero)
+Si no hay registros previos se mostrarán con un guion (-), y si no se introducen datos en el mes actual, aparecerá 0€. (Posiblemente se cambie esto a otro guion)
+
+Por el momento, esta sección no está automatizada con ninguna API de tercero, y ahora mismo es responsabilidad del usuario introducir este seguimiento a mano, se está planeando que pueda ser un enfoque híbrido, donde se podrían pedir actualizaciones diarias y que por otro lado pueda el usuario introducir los valores que correspondan (si por ejemplo es un producto raro que no tenga un ISIN, por ejemplo algo de coleccionismo, o que no esté registrado en el API del tercero)
 
 El formulario para añadir un valor es muy simple, vasta introducir el día y hora, el producto y el valor en ese instante:
 
