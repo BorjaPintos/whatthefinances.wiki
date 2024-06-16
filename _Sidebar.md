@@ -12,6 +12,7 @@
     * [Categorías Gasto](https://github.com/BorjaPintos/whatthefinances/wiki/Categor%C3%ADas-Gasto)
     * [Brokers](https://github.com/BorjaPintos/whatthefinances/wiki/Brokers)
     * [Bolsas](https://github.com/BorjaPintos/whatthefinances/wiki/Bolsas)
-    * [Operaciones Favoritas](https://github.com/BorjaPintos/whatthefinances/wiki/Operaciones-Favoritas)
     * [Productos](https://github.com/BorjaPintos/whatthefinances/wiki/Productos)
+    * [Operaciones Favoritas](https://github.com/BorjaPintos/whatthefinances/wiki/Operaciones-Favoritas)
+
 
