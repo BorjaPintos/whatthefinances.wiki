@@ -4,3 +4,8 @@ Aquí, no te se te va a generar el borrador de la declaración ni mucho menos, s
 
 ![haciendaparte2](https://github.com/BorjaPintos/whatthefinances/assets/7646824/58f914e7-9d4c-4bd9-bd92-9983446cc69e)
 
+Por esa razón es importante usar correctamente las categorías de ingreso/gasto, para que en esta pantalla se pueda calcular todo correctamente.
+
+Las categorías ingreso/gasto reservadas para realizar estos cálculos son:
+
+# TODO
