@@ -1,6 +1,6 @@
 Aquí podrás añadir, editar o eliminar productos.
 
-Un producto es todo aquello que se puede invertir, desde una acción, ETF, fondo de inversión, Onzas de oro etc.
+Un producto es todo aquello que se puede invertir, desde una acción, ETF, fondo de inversión, Onzas de oro e incluso productos de colección, cualquier cosa que quieras llevar un seguimiento de la inversión y cómo fluctúa su precio a lo largo del tiempo.
 
 En este caso no se añade ningún producto por defecto, porque la oferta de inversión es muy alta, y además se hace muy complicado tener luego que seleccionarlo en el formulario, por esa razón, es mejor tener únicamente registrados los productos que invertimos o pensamos en invertir.
 
