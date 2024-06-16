@@ -1,7 +1,7 @@
 En esta sección podrás configurar las siguientes secciones:
 * [Categorías Ingreso](https://github.com/BorjaPintos/whatthefinances/wiki/Categor%C3%ADas-Ingreso)
 * [Categorías Gasto](https://github.com/BorjaPintos/whatthefinances/wiki/Categor%C3%ADas-Gasto)
-* Brokers
+* [Brokers](https://github.com/BorjaPintos/whatthefinances/wiki/Brokers)
 * [Bolsas](https://github.com/BorjaPintos/whatthefinances/wiki/Bolsas)
 * Productos
 * [Operaciones Favoritas](https://github.com/BorjaPintos/whatthefinances/wiki/Operaciones-Favoritas)
