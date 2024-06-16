@@ -7,6 +7,9 @@
   * [Cuentas](https://github.com/BorjaPintos/whatthefinances/wiki/Cuentas)
   * [Monederos](https://github.com/BorjaPintos/whatthefinances/wiki/Monederos)
   * [Operaciones](https://github.com/BorjaPintos/whatthefinances/wiki/Operaciones)
+  * [Hacienda](https://github.com/BorjaPintos/whatthefinances/wiki/Hacienda)
+  * [Posiciones](https://github.com/BorjaPintos/whatthefinances/wiki/Posiciones)
+  * [Resumen](https://github.com/BorjaPintos/whatthefinances/wiki/Resumen)
   * [Configuración](https://github.com/BorjaPintos/whatthefinances/wiki/Configuraci%C3%B3n)
     * [Categorías Ingreso](https://github.com/BorjaPintos/whatthefinances/wiki/Categor%C3%ADas-Ingreso)
     * [Categorías Gasto](https://github.com/BorjaPintos/whatthefinances/wiki/Categor%C3%ADas-Gasto)
@@ -14,5 +17,6 @@
     * [Bolsas](https://github.com/BorjaPintos/whatthefinances/wiki/Bolsas)
     * [Productos](https://github.com/BorjaPintos/whatthefinances/wiki/Productos)
     * [Operaciones Favoritas](https://github.com/BorjaPintos/whatthefinances/wiki/Operaciones-Favoritas)
+
 
 
