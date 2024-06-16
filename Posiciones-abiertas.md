@@ -20,7 +20,11 @@ Ejemplo para Onza de Oro, dejando el campo bolsa en Ninguna y bróker en ninguno
 
 ![onzadeoro](https://github.com/BorjaPintos/whatthefinances/assets/7646824/c4451be1-0ae4-4123-9af2-4a2f4f2b9f50)
 
-
 Esta es la vista general de las posiciones abiertas:
 
+![posiciones abiertas](https://github.com/BorjaPintos/whatthefinances/assets/7646824/dd145e9f-658a-4273-a029-35bfee67877d)
+
+Los colores mostrarán si hay pérdidas (rojo), ganancias (verde), o neutral (azul), teniendo en cuenta las comisiones, dividendos etc.
+
+En la columna de acciones, se puede editar, eliminar o cerrar la posición.
 
