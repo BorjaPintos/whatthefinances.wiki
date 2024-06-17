@@ -1,3 +1,5 @@
+Antes es importante que veas este vídeo de youtube: https://www.youtube.com/watch?v=Xp0UFRTOrBE dónde explica muy bien el método de las 6 cuentas (también lo encontrarás por internet con el método de los 6 jarrones)
+
 Mucha gente tiene dudas de estas dos secciones que parecen lo mismo.
 Cómo ya se anunciaba en la página principal esto ayuda a tener un control de dónde está realmente tu dinero (monederos) y en qué puedes gastarlo y ahorrarlo (Cuentas)
 
