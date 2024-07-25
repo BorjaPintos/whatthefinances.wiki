@@ -1,4 +1,4 @@
-En esta página se verán 23 tablas.
+En esta página se verán 2 tablas.
 La primera tabla, únicamente tiene en cuenta las categorías gasto mes a mes durante el último año.
 La segunda tabla, únicamente tiene en cuenta las categorías ingreso mes a mes durante el último año.
 
