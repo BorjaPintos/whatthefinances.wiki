@@ -17,6 +17,7 @@
     * [Resumen de cuentas](https://github.com/BorjaPintos/whatthefinances/wiki/Resumen-de-cuentas)
     * [Resumen de monederos](https://github.com/BorjaPintos/whatthefinances/wiki/Resumen-de-monederos)
     * [Resumen de categorías](https://github.com/BorjaPintos/whatthefinances/wiki/Resumen-de-categorias)
+    * [Resumen de inversiones](https://github.com/BorjaPintos/whatthefinances/wiki/Resumen-de-inversiones)
   * [Configuración](https://github.com/BorjaPintos/whatthefinances/wiki/Configuraci%C3%B3n)
     * [Categorías Ingreso](https://github.com/BorjaPintos/whatthefinances/wiki/Categor%C3%ADas-Ingreso)
     * [Categorías Gasto](https://github.com/BorjaPintos/whatthefinances/wiki/Categor%C3%ADas-Gasto)
